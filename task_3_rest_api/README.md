@@ -1,5 +1,5 @@
-# Task 3 — REST API
+# Python Testing Homework
 
-Install: `pip install -r requirements.txt`; run the application with `uvicorn app.main:app --reload`; tests with `pytest -v`. TestClient fixtures replace the database path with a temporary file. Coverage: `pytest --cov=app --cov-report=term-missing`.
+Four learning projects: Bank Account unit tests, Online Store service/integration tests, FastAPI CRUD tests, and mocked Ticket Booking tests. Each subproject has its own README and requirements. Run tests from each task directory with `pytest -v`. For coverage use `pytest --cov=app --cov-report=term-missing` and `pytest --cov=app --cov-report=html`.
 
-Note: The API schema validates name/email lengths and age range. Email syntax is intentionally simple in this learning version.
+For task 3, launch `uvicorn app.main:app --reload` from its folder.
